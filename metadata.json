@@ -1,0 +1,6 @@
+{
+  "name": "Teologia Kids",
+  "description": "Material digital premium para ensinar a Bíblia às crianças de 5 a 10 anos. Atividades, histórias, jogos e muito mais. Acesso vitalício por apenas R$ 10,90.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
